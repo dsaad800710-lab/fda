@@ -210,3 +210,14 @@ body.idle #count { opacity: 0; }
 .ws.strip { background: linear-gradient(90deg,#e4002b,#ff7a00,#ffd400,#3cb44b,#00a3e0,#1d4ed8,#e4002b,#ff7a00,#ffd400,#3cb44b,#00a3e0,#1d4ed8); background-size: 200% 100%; animation: wstrip 4s linear infinite; box-shadow: 0 0 14px rgba(255,255,255,.5); }
 @keyframes wstrip { to { background-position: -100% 0; } }
 .ws.rot3, .ws.rot3b { background: #0b1a3a; }
+
+.fda-logo { height: 96px; display: block; }
+
+/* Portada en blanco (logos a color) */
+.scene.light { background: #fff; color: #0b0d12; }
+.scene.light .grid { opacity: .12; filter: invert(1); }
+.scene.light .logo-st { filter: invert(1); }
+.scene.light .x-mark { color: #9aa3ad; }
+.scene.light .eyebrow { color: #5b6672; }
+.scene.light .small { color: #5b6672; }
+.fda-logo.color { height: 110px; }
